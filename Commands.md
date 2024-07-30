@@ -13,18 +13,11 @@ Commands:
 ```
 
 There are arguments (commands inside commands) for each of these commands, so either type `flomo <command> --help` or check out the wikipages I've written for ya.
-## Available Commands
-### init (i)
-Initialize the required files for Flomo.
-### start (s)
-Start a Flowmodoro session.
-### tracking (t)
-Show the tracking history.
-### delete (d)
-Delete sessions.
-### change (ch)
-Change session data.
-### config (cf)
-Change the config values or get the config file path.
-### error (er)
-Show the error log.
+## Commands' Wikipages
+- [[init (i)]] 
+- [[start (s)]]
+- [[tracking (t)]]
+- [[delete (d)]]
+- [[change (ch)]]
+- [[config (cf)]]
+- [[error (er)]]
