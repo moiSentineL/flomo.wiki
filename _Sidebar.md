@@ -1,11 +1,11 @@
-- Usage Guide
-- Commands
-  - init (i)
-  - start (s)
-  - tracking (t)
-  - delete (d)
-  - change (ch)
-  - config (cf)
-  - error (er)
-- Configuration
-- Pro-Tips
+- [[Usage Guide Home|Home]]
+- [[Commands]]
+  - [[init (i)]]
+  - [[start (s)]]
+  - [[tracking (t)]]
+  - [[delete (d)]]
+  - [[change (ch)]]
+  - [[config (cf)]]
+  - [[error (er)]]
+- [[Configuration]]
+- [[Pro-Tips]]
