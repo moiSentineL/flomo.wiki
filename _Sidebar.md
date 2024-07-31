@@ -2,7 +2,7 @@
 - [[Commands]]
 	- [[init (i)]]
 	- [[start (s)]]
-	- [[tracking (t)]]
+	- [[track (t)]]
 	- [[delete (d)]]
 	- [[change (ch)]]
 	- [[config (cf)]]

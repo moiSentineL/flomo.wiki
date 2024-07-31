@@ -5,7 +5,7 @@ Just use any of the following commands after `flomo` in terminal. You can type t
 Commands:  
  init (i)      Initialize the required files for Flomo.  
  start (s)     Start a Flowmodoro session.  
- tracking (t)  Show the tracking history.  
+ track (t)     Show the session history.  
  delete (d)    Delete sessions.  
  change (ch)   Change session data.  
  config (cf)   Change the config values or get the config file path.  
@@ -16,7 +16,7 @@ There are arguments (commands inside commands) for each of these commands, so ei
 ## Commands' Wikipages
 - [[init (i)]] 
 - [[start (s)]]
-- [[tracking (t)]]
+- [[track (t)]]
 - [[delete (d)]]
 - [[change (ch)]]
 - [[config (cf)]]
