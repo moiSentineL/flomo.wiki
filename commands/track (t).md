@@ -1,7 +1,7 @@
 ## TL;DR
 > Bank Balance, but for the sessions you've done before.
 
-You can see what you worked on, with their date, duration, tag and names. Like this:
+You can see what you worked on, with their date, duration, tag and names. Basically the session history, like this:
 
 ![tracking-ui.png](assets/tracking-ui.png)
 
