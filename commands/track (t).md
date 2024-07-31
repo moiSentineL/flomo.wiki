@@ -3,7 +3,7 @@
 
 You can see what you worked on, with their date, duration, tag and names. Like this:
 
-![tracking-ui.png](tracking-ui.png)
+![tracking-ui.png](assets/tracking-ui.png)
 
 and **rejoice** on the jobs well done!
 
