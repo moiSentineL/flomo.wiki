@@ -24,7 +24,7 @@ flomo s -t study -n "trigonometry mfers"
 
 It will show:
 
-![flow-start.png](flow-start.png)
+![flow-start.png](assets/flow-start.png)
 
 ---
 ### Next Up: [[track (t)]]
