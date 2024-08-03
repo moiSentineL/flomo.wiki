@@ -63,4 +63,5 @@ If you run `flomo t` again, you'll see that the sessions are gone:
 ![post-delete.png](assets/post-delete.png)
 
 ---
-### Next Up: [[change (ch)]]
+### Next Up: [[update (u)]]
+### Back to [[Commands]]

@@ -29,3 +29,4 @@ and it will just output the log in the terminal itself.
 
 ---
 ### Next Up: [best cases for flomo](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+### Back to [[Commands]]

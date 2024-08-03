@@ -3,13 +3,13 @@ Just use any of the following commands after `flomo` in terminal. You can type t
 
 ```
 Commands:  
- init (i)      Initialize the required files for Flomo.  
- start (s)     Start a Flowmodoro session.  
- track (t)     Show the session history.  
- delete (d)    Delete sessions.  
- change (ch)   Change session data.  
- config (cf)   Change the config values or get the config file path.  
- error (er)    Show the error log.
+ init (i)    Initialize the required files for Flomo.  
+ start (s)   Start a Flowmodoro session.  
+ track (t)   Show the session history.  
+ delete (d)  Delete sessions.  
+ update (u)  Update session data.  
+ config (c)  Change the config values or get the config file path.  
+ error (e)   Show the error log.
 ```
 
 There are arguments (commands inside commands) for each of these commands, so either type `flomo <command> --help` or check out the wikipages I've written for ya.
@@ -18,6 +18,6 @@ There are arguments (commands inside commands) for each of these commands, so ei
 - [[start (s)]]
 - [[track (t)]]
 - [[delete (d)]]
-- [[change (ch)]]
-- [[config (cf)]]
-- [[error (er)]]
+- [[update (u)]]
+- [[config (c)]]
+- [[error (e)]]
